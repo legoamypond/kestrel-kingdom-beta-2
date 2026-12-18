@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://cnhjlkmirlth4"
+path="res://.godot/imported/House In a Forest Loop.ogg-b0141e6ccb65f452c0a8277559615469.oggvorbisstr"
+
+[deps]
+
+source_file="res://outdated_tools/dodge the creep assets/House In a Forest Loop.ogg"
+dest_files=["res://.godot/imported/House In a Forest Loop.ogg-b0141e6ccb65f452c0a8277559615469.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

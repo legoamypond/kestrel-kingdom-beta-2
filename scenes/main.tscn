@@ -1,6 +1,6 @@
 [gd_scene format=4 uid="uid://cpx42n6umt2bu"]
 
-[ext_resource type="Script" uid="uid://d2iyqlnawrsqs" path="res://scenes/main.gd" id="1_jyhfs"]
+[ext_resource type="Script" uid="uid://d2iyqlnawrsqs" path="res://script/main.gd" id="1_jyhfs"]
 [ext_resource type="TileSet" uid="uid://cb3sqej3awihd" path="res://practice_isometric_tiles/updated_pracice_set_tile_set.tres" id="2_0wfyh"]
 [ext_resource type="PackedScene" uid="uid://duo6xxpuuodig" path="res://scenes/test_iso_player.tscn" id="2_sugp2"]
 

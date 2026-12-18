@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bur8lc85xxgis"
-path="res://.godot/imported/playerGrey_walk2.png-43eb02ab288840a9c712331bd8d81c1c.ctex"
+uid="uid://bvsbnmg4slog7"
+path="res://.godot/imported/playerGrey_walk1.png-da464c3056517cd05cf9f1673740d006.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://dodge the creep assets/playerGrey_walk2.png"
-dest_files=["res://.godot/imported/playerGrey_walk2.png-43eb02ab288840a9c712331bd8d81c1c.ctex"]
+source_file="res://outdated_tools/dodge the creep assets/playerGrey_walk1.png"
+dest_files=["res://.godot/imported/playerGrey_walk1.png-da464c3056517cd05cf9f1673740d006.ctex"]
 
 [params]
 

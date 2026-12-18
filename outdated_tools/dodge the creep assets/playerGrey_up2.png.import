@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://d1tj3dvuuqw8y"
-path="res://.godot/imported/playerGrey_up2.png-e2930431ebdc3601086c33676a53973c.ctex"
+path="res://.godot/imported/playerGrey_up2.png-5e5f381b699cd7214106dc41a62ca6f8.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://dodge the creep assets/playerGrey_up2.png"
-dest_files=["res://.godot/imported/playerGrey_up2.png-e2930431ebdc3601086c33676a53973c.ctex"]
+source_file="res://outdated_tools/dodge the creep assets/playerGrey_up2.png"
+dest_files=["res://.godot/imported/playerGrey_up2.png-5e5f381b699cd7214106dc41a62ca6f8.ctex"]
 
 [params]
 

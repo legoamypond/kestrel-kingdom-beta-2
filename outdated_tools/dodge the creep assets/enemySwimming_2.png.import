@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bpe0iwjm2pjy8"
-path="res://.godot/imported/enemySwimming_2.png-1529e6c6aa1c83a1fab07d79bc9551cf.ctex"
+path="res://.godot/imported/enemySwimming_2.png-3a51ae9466fc02bd39d49036603ab67c.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://dodge the creep assets/enemySwimming_2.png"
-dest_files=["res://.godot/imported/enemySwimming_2.png-1529e6c6aa1c83a1fab07d79bc9551cf.ctex"]
+source_file="res://outdated_tools/dodge the creep assets/enemySwimming_2.png"
+dest_files=["res://.godot/imported/enemySwimming_2.png-3a51ae9466fc02bd39d49036603ab67c.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cnr40n3ho0ol3"
-path="res://.godot/imported/enemyWalking_2.png-0cf2b9944aab52da1c3e964fb32b4c8b.ctex"
+uid="uid://cwt5f5r7fdpip"
+path="res://.godot/imported/playerGrey_up1.png-4fc53c28c9dc859c77cb134ef311f6ee.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://dodge the creep assets/enemyWalking_2.png"
-dest_files=["res://.godot/imported/enemyWalking_2.png-0cf2b9944aab52da1c3e964fb32b4c8b.ctex"]
+source_file="res://outdated_tools/dodge the creep assets/playerGrey_up1.png"
+dest_files=["res://.godot/imported/playerGrey_up1.png-4fc53c28c9dc859c77cb134ef311f6ee.ctex"]
 
 [params]
 

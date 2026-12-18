@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://binv53ra6q0xk"
-path="res://.godot/imported/enemyFlyingAlt_2.png-148f73b80d9edbae85dc8c2d8e02e37d.ctex"
+path="res://.godot/imported/enemyFlyingAlt_2.png-1073b50f979d91c0ace3b43530839768.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://dodge the creep assets/enemyFlyingAlt_2.png"
-dest_files=["res://.godot/imported/enemyFlyingAlt_2.png-148f73b80d9edbae85dc8c2d8e02e37d.ctex"]
+source_file="res://outdated_tools/dodge the creep assets/enemyFlyingAlt_2.png"
+dest_files=["res://.godot/imported/enemyFlyingAlt_2.png-1073b50f979d91c0ace3b43530839768.ctex"]
 
 [params]
 

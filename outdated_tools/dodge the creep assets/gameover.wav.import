@@ -3,12 +3,12 @@
 importer="wav"
 type="AudioStreamWAV"
 uid="uid://bpjlheddo7anq"
-path="res://.godot/imported/gameover.wav-419e41d8e019a6f07c4c11a38566f8ff.sample"
+path="res://.godot/imported/gameover.wav-c3c68e5dcadb1ad4ef2dc2fab3bc97ee.sample"
 
 [deps]
 
-source_file="res://dodge the creep assets/gameover.wav"
-dest_files=["res://.godot/imported/gameover.wav-419e41d8e019a6f07c4c11a38566f8ff.sample"]
+source_file="res://outdated_tools/dodge the creep assets/gameover.wav"
+dest_files=["res://.godot/imported/gameover.wav-c3c68e5dcadb1ad4ef2dc2fab3bc97ee.sample"]
 
 [params]
 

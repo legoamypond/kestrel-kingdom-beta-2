@@ -1,7 +1,0 @@
-[gd_scene format=3 uid="uid://q1gfqoba3qpl"]
-
-[node name="HUD" type="CanvasLayer" unique_id=1429156547]
-
-[node name="testButton" type="Button" parent="." unique_id=953949592]
-offset_right = 8.0
-offset_bottom = 8.0
