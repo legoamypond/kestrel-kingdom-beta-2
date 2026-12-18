@@ -1,7 +1,7 @@
 [gd_scene format=4 uid="uid://dko21fr1y7mkm"]
 
 [ext_resource type="TileSet" uid="uid://cb3sqej3awihd" path="res://practice_isometric_tiles/updated_pracice_set_tile_set.tres" id="1_kduhx"]
-[ext_resource type="Script" uid="uid://dmqanut81wf1t" path="res://scenes/test_park.gd" id="1_nfu81"]
+[ext_resource type="Script" uid="uid://dmqanut81wf1t" path="res://script/test_park.gd" id="1_nfu81"]
 [ext_resource type="FontFile" uid="uid://3y3bi7ksf4ji" path="res://fonts/Xolonium-Regular.ttf" id="2_0y06c"]
 [ext_resource type="PackedScene" uid="uid://duo6xxpuuodig" path="res://scenes/test_iso_player.tscn" id="2_odjib"]
 
