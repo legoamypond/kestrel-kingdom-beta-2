@@ -266,3 +266,6 @@ animation = &"idle"
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=860738784]
 position = Vector2(702, 871)
 shape = SubResource("CircleShape2D_stvqk")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=68498263]
+position = Vector2(682, 878)
