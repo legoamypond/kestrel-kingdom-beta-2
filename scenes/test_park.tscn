@@ -8,6 +8,9 @@
 [sub_resource type="CircleShape2D" id="CircleShape2D_stvqk"]
 radius = 126.649124
 
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_0y06c"]
+bg_color = Color(0.7621257, 0.5288348, 0.5475155, 1)
+
 [node name="test_park" type="Node" unique_id=1807356084]
 script = ExtResource("1_nfu81")
 
@@ -39,7 +42,35 @@ offset_bottom = 23.0
 theme_override_font_sizes/font_size = 32
 text = "FACT HERE!!!"
 
+[node name="Fact1Panel" type="Panel" parent="." unique_id=1873708636]
+custom_minimum_size = Vector2(250, 150)
+offset_left = 500.0
+offset_top = 390.0
+offset_right = 1179.0
+offset_bottom = 766.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_0y06c")
+
+[node name="Fact1PanelLabel" type="Label" parent="Fact1Panel" unique_id=972955559]
+layout_mode = 0
+offset_left = 51.0
+offset_top = 75.0
+offset_right = 255.0
+offset_bottom = 120.0
+theme_override_colors/font_color = Color(0.025398329, 0.022630021, 0.002255652, 1)
+theme_override_font_sizes/font_size = 32
+text = "Kestrels have been spoted on sports
+stadium lights  and streamed on TV"
+
+[node name="Button" type="Button" parent="Fact1Panel" unique_id=1459466877]
+layout_mode = 0
+offset_left = 613.0
+offset_right = 680.0
+offset_bottom = 82.0
+theme_override_font_sizes/font_size = 32
+text = "X"
+
 [node name="test_iso_player" parent="." unique_id=193435586 instance=ExtResource("2_odjib")]
+position = Vector2(28, -11)
 
 [node name="Camera2D" type="Camera2D" parent="test_iso_player" unique_id=1378308409]
 position = Vector2(716, 867)
@@ -52,3 +83,4 @@ offset_bottom = 760.0
 theme_override_font_sizes/font_size = 64
 
 [connection signal="area_entered" from="Fact1" to="." method="_on_fact_1_area_entered"]
+[connection signal="pressed" from="Fact1Panel/Button" to="." method="_on_button_pressed"]
